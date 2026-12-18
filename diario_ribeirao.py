@@ -166,8 +166,8 @@ async def main():
     resumo = resumir_com_gemini(titulo, texto)
     print(resumo)
 
-    arquivo_resumo = PASTA_SAIDA / "ultimo_resumo.txt"
-    arquivo_resumo.write_text(f"{titulo}\n\n{resumo}", encoding="utf-8")
+    arquivo_resumo = Path("ultimo_resumo.md")
+    arquivo_resumo.write_text(f"# {titulo}\n\n{resumo}", encoding="utf-8")
 
 
 if __name__ == "__main__":

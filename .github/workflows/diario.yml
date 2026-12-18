@@ -30,9 +30,10 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python diario_ribeirao.py
 
-      - name: Salvar resumo como arquivo para leitura
-        if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: resumo-diario
-          path: edicoes_diario/ultimo_resumo.txt
+      - name: Atualizar ultimo_resumo.md no repositorio
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add ultimo_resumo.md
+          git diff --staged --quiet || git commit -m "Atualiza resumo do Diario Oficial"
+          git push

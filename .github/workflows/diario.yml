@@ -3,7 +3,7 @@ name: Resumo Diario Oficial Ribeirao Preto
 on:
   schedule:
     # 21:00 UTC = 18:00 BRT (segunda a sexta)
-    - cron: '0 21 * * 1-5'
+    - cron: '0 23 * * 1-5'
   workflow_dispatch: # Permite rodar manualmente para testar
 
 jobs:

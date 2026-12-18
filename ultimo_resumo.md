@@ -1,56 +1,67 @@
 # Download | Leitura Digital
 
-Aqui está o relatório de monitoramento do Diário Oficial de Ribeirão Preto (Edição nº 12.544, de 17 de dezembro de 2026), estruturado conforme as suas diretrizes:
+Aqui está o relatório de monitoramento do Diário Oficial de Ribeirão Preto (Edição nº 12.545, de 18 de dezembro de 2026), estruturado conforme as suas diretrizes:
 
 ---
 
-### 1. Destaques e Assuntos de Atenção (Foco na Secretaria da Fazenda e áreas correlatas)
-*Embora não haja menção explícita à Secretaria da Fazenda nos tópicos tradicionais de relatórios fiscais, destaca-se a publicação da **Lei nº 15.380/2026**, que prorroga o prazo de adesão ao "Programa Refis Ribeirão 2026" até **23 de dezembro de 2026**, impactando diretamente a arrecadação municipal, fluxo de caixa e negociação de débitos tributários/fiscais de competência da administração direta e indireta. Adicionalmente, foram publicados diversos extratos de atas de registro de preços e licitações de alto valor para abastecimento da rede municipal de saúde (ex: Pregão Eletrônico SRP nº 233/2026, estimado em mais de R$ 32 milhões).*
+### 1. Destaques e Impactos na Secretaria da Fazenda e Gestão Orçamentária
+*Embora não citem explicitamente a Secretaria da Fazenda como autora direta, as seguintes publicações possuem forte impacto financeiro, orçamentário e de gestão de recursos do município:*
+* **Adjudicação e Homologação de Material Escolar:** Grande movimentação financeira através da homologação do Pregão Eletrônico nº 0230/2025 (Secretaria Municipal de Educação), com múltiplos lotes adjudicados a diversas empresas (destacando-se contratos milionários como o da *F.G.L. Rodrigues Ltda.* de R$ 2.036.925,00 e da *Aliança Comércio* de R$ 1.433.867,32), impactando diretamente as dotações de suprimentos educacionais.
+* **Contratação de Serviços de Zeladoria Urbana:** Publicação de extrato de contrato com o *Consórcio DGB-STARLING* decorrente do Pregão Eletrônico nº 211/2026, no valor expressivo de **R$ 21.306.024,00**, com dotação específica na área de serviços urbanos e áreas verdes (Processo nº 199315/2026).
+* **Atas de Registro de Preços e Termos de Fomento/Colaboração:** Divisão de atas para aquisição de carnes para a Assistência Social (Pregão nº 192/2026), rerratificação de termo de colaboração com o *CERPO* (valor global atualizado para R$ 4.952.832,00) e termo de fomento com o Hospital de Câncer de Ribeirão Preto.
 
 ---
 
-### 2. Resumo Executivo Objetivo das Principais Publicações
-* **Leis Municipais:** 
-  * **Lei nº 15.379/2026:** Revoga lei anterior e autoriza a concessão de direito real de uso de imóvel público (Praça V do Jardim Irajá) à Augusta e Respeitável Loja Simbólica Antônio Duarte Nogueira por 30 anos, mediante encargos sociais e comunitários fiscalizados pela SEMAS.
-  * **Lei nº 15.380/2026:** Prorroga o prazo de adesão ao Programa Refis Ribeirão 2026 até 23 de dezembro de 2026.
-* **Decretos:**
-  * **Decreto nº 289/2026:** Rerratifica o Decreto nº 113/2026, ajustando a destinação de unidades habitacionais de interesse social (HIS-1 e HIS-2) no empreendimento imobiliário "Vida Nova Ribeirão - Scodro I".
-* **Secretaria de Administração / Recursos Humanos:** Divulgação do resultado das análises de processos de Promoção de Classe (PCCS) de 2024 (deferidos e indeferidos), com prazo de recurso de 3 dias úteis (18/12 a 22/12/2026).
-* **Assistência Social (SEMAS / CMAS / CMI):** Diversas resoluções aprovando o calendário de reuniões de 2027, novas inscrições e prorrogações de serviços socioassistenciais (SCFV), cofinanciamento de emergência, repasses e a convocação do processo eleitoral do CMADS.
-* **Saúde e Fundação Hospital Santa Lydia:** Nomeações/exonerações de chefias em UBSs/UPAs, chamamentos públicos de processos seletivos e editais de licitação para insumos de saúde.
+### 2. Resumo Executivo das Principais Publicações
+* **Gabinete do Prefeito:** Portaria de exoneração a pedido de médica ginecologista lotada na Saúde e nomeação de membros para as Juntas Administrativas de Recursos de Infrações (JARIs).
+* **Controladoria Geral do Município:** Instauração de três Processos Administrativos Disciplinares (PADs) contra servidores municipais (Portarias nº 214, 215 e 216).
+* **Secretaria Municipal de Assistência Social (SEMAS):** Autorização de motorista para condução de veículos oficiais, publicação das propostas aprovadas na 13ª Conferência Municipal dos Direitos da Criança e do Adolescente, e edital de convocação para eleição do CMAS (Gestão 2027-2029).
+* **Secretaria Municipal de Educação:** Indeferimento de funcionamento do "Colégio Beija-Flor", homologação de Projeto Político-Pedagógico e conclusão do Chamamento Público nº 01/2026 para celebração de termos de colaboração em creches com organizações da sociedade civil (Casa da Criança Irmã Crucifixa e IJEPAM).
+* **Administração Indireta (FIPASE, IPM, SASSOM, RP Mobi):** 
+  * FIPASE estabeleceu prazo limite para reuniões do conselho fiscal e regulamentou jornada de trabalho e banco de horas.
+  * IPM concedeu aposentadorias (regimes estatutários e pedágio) e contratou plataforma Microsoft 365 por dispensa de licitação.
+  * SASSOM revogou resolução sobre parametrização de cirurgias eletivas com médicos não credenciados.
+  * RP Mobi prorrogou prazo de comissão processante disciplinar e interrompeu férias de engenheiro por necessidade de serviço.
+* **Fundação Hospital Santa Lydia:** Prorrogação de processo de seleção, chamamentos públicos para contratação de diversos cargos efetivos (enfermeiro, farmacêutico, auxiliar, etc.) e termos aditivos contratuais para exames laboratoriais e locação de containers (UPA Norte).
+* **Poder Legislativo:** Promulgação de leis municipais rejeitadas pelo veto do executivo (Política de prevenção ao Herpes Zóster e Programa de Cuidado Odontológico para vítimas de violência doméstica), além de decretos legislativos concedendo títulos de "Empresa Amiga Cidadã".
 
 ---
 
-### 3. Ocorrências Relacionadas às Palavras-Chave
+### 3. Ocorrências Relacionadas às Palavras-Chave de Interesse
 
-#### 📌 LICITAÇÃO
-1. **Secretaria Municipal de Administração (Avisos de Licitação):**
-   * **Pregão Eletrônico nº 0223/2026 (Proc. 218132/2026):** Aquisição de materiais e equipamentos de mergulho para o Corpo de Bombeiros. Valor estimado: R$ 29.352,39. Abertura: 05/01/2027. (Exclusivo ME/EPP/MEI).
-   * **Pregão Eletrônico SRP nº 233/2026 (Proc. 241083/2026):** Registro de Preços para aquisição de medicamentos e insumos para abastecer a rede municipal de saúde. Valor estimado: **R$ 32.010.184,38**. Abertura: 05/01/2027.
-   * **Pregão Eletrônico nº 241/2026 (Proc. 251053/2026):** Aquisição de vedações, componentes mecânicos e materiais de manutenção para a Seção Mecânica (Oficina de Bombas). Valor estimado: R$ 221.692,49. Abertura: 05/01/2027.
-   * **Pregão Eletrônico nº 0247/2026 (Proc. 252488/2026):** Registro de Preços para aquisição de cobertores de microfibra para a Secretaria Municipal de Assistência Social. Valor estimado: R$ 402.000,00. Abertura: 05/01/2027.
-2. **Secretaria Municipal de Administração (Atas de Registro de Preços):** Divulgação de extratos (Atas nº 161-01 a 161-05/2026) referentes à aquisição de medicamentos da REMUME com empresas farmacêuticas (Alfa e Omega, Cristalia, MC Mura, Prati-Donaduzzi e Tolesul).
-3. **Fundação Hospital Santa Lydia:** Extrato de aquisição (Proc. 001414/2026) com a empresa Móveis Ribeirão Ltda. no valor de R$ 18.800,00 para fabricação de mobiliário sob medida para a UCE (Sala Vermelha).
+* **DECRETO:**
+  * *Poder Executivo:* Decreto nº 135/2001 citado como base regimental para as JARIs. Decretos nº 257/1994, 230/1998 e 208/2002 citados pela SEMAS. Decreto nº 203/2021 (Regimento Interno da CGM) e Decreto nº 048/2017 (regulação de parcerias da Educação).
+  * *Poder Legislativo:* Promulgação dos **Decretos Legislativos nº 25/2026 e nº 26/2026**, conferindo o título de "Empresa Amiga Cidadã" à FATESA e à Interunion Comércio Internacional, respectivamente.
 
-#### 👤 NOMEAÇÃO
-1. **Gabinete do Prefeito / Várias Secretarias (Portarias):**
-   * **Israel Marchiori Junior:** Nomeado Chefe de Seção de Acolhimento Institucional para Adultos e Família (SEMAS) – Portaria nº 2020/2026.
-   * **Alex Romualdo da Silva:** Nomeado Chefe de Setor da UBS Vila Mariana e USF Estação do Alto (Saúde) – Portaria nº 2029/2026.
-   * **Luciana Aparecida Luvezuti Gonçalves:** Nomeada Chefe de Setor da USF Jardim Marchesi e Centro de Referência em DST/Aids (Saúde) – Portaria nº 2031/2026.
-   * **Carolina Carvalho Menez Pinto Nascimento:** Nomeada Gerente Odontológico(a) da Secretaria Municipal de Saúde – Portaria nº 2033/2026.
-2. **Fundação Hospital Santa Lydia:**
-   * **Olavo Ferrari:** Nomeado Coordenador Administrativo da UPA Norte (Nelson Mandela) – Portaria nº 156/2026.
-3. **Chamamentos de Aprovados (Concursos/Processos Seletivos):** Diversas convocações de candidatos habilitados para cargos efetivos na Fundação Hospital Santa Lydia (Enfermeiro, Auxiliar de Almoxarifado, Porteiro) e homologações de concursos gerais.
+* **PORTARIA:**
+  * *Gabinete do Prefeito:* **Portaria nº 2047/2026** (exoneração de médica) e nomeação das JARIs.
+  * *Controladoria Geral:* **Portarias nº 214, 215 e 216/2026** (instauração de PADs contra servidores).
+  * *Secretaria de Assistência Social:* **Portaria SEMAS nº 038/2026** (autorização de condutores de veículos oficiais).
+  * *Secretaria de Educação:* Portarias nº 1785/26 e 2011/26 (posse de gestor escolar) e Portaria SME nº 017/2026 (comissão de seleção).
+  * *SASSOM:* **Portaria nº 67/2026** (concessão de férias e substituição em cargo em comissão).
+  * *RP Mobi:* **Portaria nº 124/2026** (interrupção de férias) e **Portaria nº 125/2026** (prorrogação de PAD).
+  * *Administração / RH:* Portaria nº 1467/2022 (citada pelo IPM) e Edital de Chamamento nº 188/2026 (concurso público da Saúde).
 
-#### 📄 PORTARIA
-* **Gabinete do Prefeito:** Publicação de dezenas de portarias de movimentação de pessoal estatutário, entre concessões de férias, licença-prêmio, interrupção de cessão (Câmara Municipal), readaptações médicas definitivas (Secretaria de Educação), exonerações a pedido e designações de funções de confiança (Portarias nº 2020 a 2045/2026).
-* **Fundação Hospital Santa Lydia:** Publicação das Portarias nº 155 e 156/2026 (exoneração e nomeação de chefia na UPA Norte).
+* **LICITAÇÃO:**
+  * *Secretaria de Administração / Compras:* 
+    * **Adjudicação e Homologação** do Pregão Eletrônico nº 0230/2025 (Aquisição de material escolar para a Educação, com múltiplos fornecedores e lotes).
+    * **Avisos de Licitação (Pregões Eletrônicos):** 
+      * SRP nº 0189/2026 (Eletrodomésticos - R$ 874,7 mil).
+      * SRP nº 205/2026 (Headsets USB - R$ 46 mil).
+      * Pregão nº 0243/2026 (Colchões D23 - R$ 406,2 mil).
+      * SRP nº 252/2026 (Materiais pedagógicos para escolas - R$ 5,76 milhões).
+      * SRP nº 0253/2026 (Móveis para Unidades de Saúde - R$ 2,20 milhões).
+    * Extratos de Atas de Registro de Preços (Aquisição de carnes para a Assistência Social).
+    * Extrato de contrato de prestação de serviços em áreas verdes (Consórcio DGB-STARLING - R$ 21,3 milhões).
+  * *IPM:* Extrato de Dispensa de Licitação nº 23/2026 para contratação da plataforma Microsoft 365 (R$ 23.958,48).
 
-#### 📜 DECRETO
-* **Gabinete do Prefeito:**
-   * **Decreto nº 289/2026:** Rerratifica o Decreto Municipal nº 113/2026, alterando obrigações de destinação de unidades habitacionais de interesse social (HIS-1 e HIS-2) pelo empreendedor imobiliário do loteamento "Vida Nova Ribeirão - Scodro I".
+* **NOMEAÇÃO / CONCURSOS / CHAMAMENTOS:**
+  * *Gabinete do Prefeito:* Nomeação de membros para as JARIs (1ª e 2ª Juntas).
+  * *Secretaria de Educação / IPM / Saúde:* Atos de posse de gestor escolar (Gesiane Amanda Sabino Tavares), concessão de aposentadorias pelo IPM (Jorge Antonio Ferreira, Eliane Soares Lopes Marques e Benvinda Maria Ribeiro Silva) e convocação de Enfermeiro de Estratégia de Saúde da Família via concurso público.
+  * *Fundação Hospital Santa Lydia:* Diversos editais de chamamento (Editais nº 931 a 937/2026) para anuência de admissão de candidatos habilitados (Assistente Administrativo, Técnico de Informática, Enfermeiro, Farmacêutico, Nutricionista, Auxiliar de Manutenção e Técnico em Segurança do Trabalho).
+  * *FUNDET:* Editais de classificação e chamamento de estagiários de nível superior (curso de Administração).
 
 ---
 
 ### 4. Integridade do Texto
-* **Status:** O texto fornecido **não aparenta estar incompleto**. Ele contém o sumário, o miolo detalhado com as portarias na íntegra, leis promulgadas, extratos de contratos/licitações e editais completos, permitindo a leitura e monitoramento integral da edição nº 12.544.
+* **O texto fornecido está completo e íntegro?** Sim. O conteúdo abrange desde o sumário executivo (Página 1) até as publicações detalhadas do Poder Executivo, Administração Direta e Indireta, Licitações, Concursos e Poder Legislativo (até a Página 22), sem indícios de truncamento ou perda de seções principais do Diário Oficial.

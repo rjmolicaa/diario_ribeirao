@@ -1,0 +1,38 @@
+name: Resumo Diario Oficial Ribeirao Preto
+
+on:
+  schedule:
+    # 21:00 UTC = 18:00 BRT (segunda a sexta)
+    - cron: '0 21 * * 1-5'
+  workflow_dispatch: # Permite rodar manualmente para testar
+
+jobs:
+  executar-robo:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Baixar codigo do repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Instalar dependencias
+        run: |
+          pip install playwright google-genai pypdf
+          playwright install chromium
+          playwright install-deps chromium
+
+      - name: Rodar robo do Diario Oficial
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python diario_ribeirao.py
+
+      - name: Salvar resumo como arquivo para leitura
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: resumo-diario
+          path: edicoes_diario/ultimo_resumo.txt

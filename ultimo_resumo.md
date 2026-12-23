@@ -1,54 +1,51 @@
 # Download | Leitura Digital
 
-Como assistente de monitoramento do Diário Oficial de Ribeirão Preto, analisei a edição nº 12.547, datada de 22 de dezembro de 2026. Abaixo, apresento o relatório estruturado conforme as suas diretrizes:
+Com base nas diretrizes fornecidas para o monitoramento do Diário Oficial de Ribeirão Preto (Edição de 23 de dezembro de 2026), segue a entrega estruturada:
 
----
-
-### 1. Monitoramento de Assuntos Ligados à Secretaria da Fazenda (e Áreas Correlatas)
-Embora nem sempre tragam o timbre explícito da Fazenda, os atos de impacto orçamentário/financeiro mapeados nesta edição foram:
-* **Lei nº 15.381 (Gabinete do Prefeito):** Autoriza a abertura de **crédito especial** no valor de **R$ 103.219,70**, processado pela *Secretaria Municipal da Fazenda* a favor da Secretaria Municipal de Saúde. O recurso provém de superávit financeiro (Emenda Parlamentar e Operação de Crédito/Caixa) para devolução de saldo remanescente do Contrato de Obra do CAPS Sul.
-* **Termos de Compromisso Urbanístico/Financeiro (Loteamento Coselli):** Foram publicados termos envolvendo aportes financeiros importantes para o *Fundo de Desenvolvimento Urbano (FUNDURB)* geridos via Secretaria de Planejamento, destacando-se contrapartidas financeiras de 3% sobre o custo de infraestrutura (R$ 195.303,67) e 1% sobre condomínios (R$ 283.489,37 cada), além de garantias na modalidade Seguro Garantia milionárias (ex: R$ 6,5 milhões para obras e R$ 53 milhões no loteamento Santa Rosa).
+### 1. Foco Especial: Secretaria Municipal da Fazenda e Assuntos Correlatos
+*   **Decreto nº 292 (17/12/2026):** Autoriza a abertura de crédito extraordinário no valor de **R$ 544.437,08** pela **Secretaria Municipal da Fazenda** a favor da Secretaria Municipal de Infraestrutura e Zeladoria. O recurso é oriundo de excesso de arrecadação do Governo Federal (Portaria nº 4.213/2026) destinado a ações emergenciais decorrentes de vendaval no município.
+*   *Nota:* Embora não tragam o nome explícito da Fazenda, diversas tabelas de vencimentos, tabelas salariais de cargos efetivos, comissionados e agentes políticos vigentes para 2026 foram publicadas pela **Secretaria Municipal de Administração**, impactando diretamente a execução orçamentária e financeira do município.
 
 ---
 
 ### 2. Resumo Executivo Objetivo das Principais Publicações
-* **Gabinete do Prefeito:** Publicou a Lei nº 15.381 (crédito especial para a Saúde) e os Decretos nº 294 (rerratificação de loteamento com apólice milionária) e nº 299 (aprovação do loteamento "Coselli", incluindo exigências de Habitação de Interesse Social - HIS).
-* **Secretaria Municipal de Cultura e Turismo:** Divulgou atas de recursos e convocação de suplentes referentes ao Edital de Chamamento Público nº 004/2026 (FMC) e Edital PNAB nº 008/2026.
-* **Secretaria Municipal de Saúde:** Instituiu e nomeou, através da Portaria nº 72/2026, o *Subcomitê Permanente de Trabalhadoras e Trabalhadores Negros*.
-* **CODERP (Em liquidação):** Convocou Acionistas para Assembleia Geral Extraordinária (AGE) em 29/12/2026 para tratar da prorrogação da liquidação da companhia.
-* **FIPASE:** Publicou a Portaria nº 15/2026 alterando a composição de sua diretoria/conselho.
-* **Secretaria Municipal de Administração / Compras:** Amplo volume de homologações e adjudicações de pregões (destacando-se contrato multibilionário/milionário de monitoramento urbano e aquisição de mobiliário escolar), além de extratos de contratos e dispensas (ex: hospedagem do sistema SOLAR BPM por R$ 664,9 mil).
-* **Fundação Dom Pedro II:** Lançamento de edital de pregão eletrônico para cortinas cênicas do Theatro Pedro II.
-* **RP Mobi:** Extratos de termos aditivos de contratos de prestação de serviços e benefícios.
-* **Fundação Hospital Santa Lydia:** Publicação de julgamento de recursos de processo seletivo, homologação de certame e aditivo de contrato médico.
-* **Câmara Municipal:** Ato da Mesa exonerando Assessor Parlamentar e extrato de aditivo para sustentação do portal institucional.
+*   **Gabinete do Prefeito:** 
+    *   Publicação de portarias de férias e substituição de cargos (ex: SASSOM) e exoneração a pedido na Secretaria de Assistência Social.
+    *   **Decretos de Inconstitucionalidade:** O Executivo determinou o não cumprimento de duas leis aprovadas pela Câmara Municipal: a Lei nº 15.370/2026 (capacitação de professores e funcionários da rede de ensino) e a Lei nº 15.377/2026 (política de prevenção e tratamento ao herpes zóster e neuralgia pós-herpética).
+    *   **Instituição de Comissão:** O Decreto nº 298/2026 institui a Comissão Municipal Permanente de Heteroidentificação, vinculada à Secretaria Municipal da Cidadania, Pessoa com Deficiência e Inclusão Social.
+*   **Secretaria Municipal de Administração:** Ampla publicação da tabela de vencimentos e remunerações para o exercício de 2026 (incluindo efetivos, comissionados, magistério, GCM e procuradores), além de editais de promoção de classe por vacância.
+*   **Secretaria Municipal de Água e Esgoto (SAERP):** Notificações de autos de infração e processos administrativos por descumprimento da Resolução ARES PCJ nº 358/2020.
+*   **Secretaria Municipal de Assistência Social:** Designação de membros para a Comissão de Seleção do Marco Regulatório do Terceiro Setor e extratos de entrada em exercício de servidores. Prorrogação de PAD do CMDCA.
+*   **Secretaria Municipal de Esportes:** Extrato de justificativa de inexigibilidade de chamamento público com o Comercial Futebol Clube para a execução da "Copa São Paulo de Futebol Júnior - Copinha 2027" no valor de R$ 402.388,80.
+*   **Secretaria Municipal de Meio Ambiente:** Notificações de autos de infração ambiental com aplicação de multas.
+*   **Secretaria Municipal de Saúde:** Instituição do Núcleo de Apoio à Proteção Infantojuvenil (NAPI) por meio da Portaria nº 80/2026; e designação de estabelecimentos de saúde (Santa Casa, Hospitais Santa Lydia, Imaculada Conceição, Electro Bonini e Cantinho do Céu) para a execução do programa "Agora Tem Especialistas" (Portaria SMS nº 82/2026).
 
 ---
 
-### 3. Seção Destacada: Ocorrências Relacionadas às Palavras-Chave
+### 3. Ocorrências Relacionadas às Palavras-Chave de Interesse
 
-#### 📜 Decretos
-* **Decreto nº 294 (Gabinete do Prefeito):** Rerratifica o Decreto nº 251/2026, atualizando a apólice de Seguro Garantia da infraestrutura do loteamento "Santa Rosa" no valor de **R$ 53.064.645,26** junto à Junto Seguros S.A.
-* **Decreto nº 299 (Gabinete do Prefeito):** Aprova o loteamento **"Coselli"** (Colinas da Toscana Empreendimentos Imobiliários), detalhando diretrizes urbanísticas, cauções, exigências de calçadas acessíveis (Lei Municipal nº 15.058/2025) e obrigatoriedade de unidades habitacionais de interesse social (HIS).
+*   **DECRETO:**
+    *   **Gabinete do Prefeito - Decreto nº 292/2026:** Autoriza crédito extraordinário de R$ 544.437,08 (via Secretaria da Fazenda para Infraestrutura e Zeladoria) devido a estado de emergência por vendaval.
+    *   **Gabinete do Prefeito - Decreto nº 293/2026:** Determina o não cumprimento da Lei nº 15.370/2026 (capacitação na rede de ensino) por inconstitucionalidade.
+    *   **Gabinete do Prefeito - Decreto nº 295/2026:** Determina o não cumprimento da Lei nº 15.377/2026 (política para Herpes Zóster) por inconstitucionalidade.
+    *   **Gabinete do Prefeito - Decreto nº 298/2026:** Institui a Comissão Municipal Permanente de Heteroidentificação no âmbito do Poder Executivo.
 
-#### 📋 Portarias
-* **Portaria nº 72/2026 - SMS (Secretaria Municipal de Saúde):** Institui e nomeia os membros do *Subcomitê Permanente de Trabalhadoras e Trabalhadores Negros*.
-* **Portaria nº 15/2026 (FIPASE):** Altera portaria anterior para excluir membro e reorganizar a composição diretiva da fundação.
-* **Portaria nº 159/2026 (Fundação Hospital Santa Lydia):** Determina a abertura de Processo Administrativo Disciplinar (PAD nº 045/2026) para apurar falta disciplinar grave de empregada.
+*   **PORTARIA:**
+    *   **Gabinete do Prefeito - Portaria nº 2054/2026:** Concede férias a agente de fiscalização e define substituição no SASSOM.
+    *   **Gabinete do Prefeito - Portaria nº 2059/2026:** Exonera a pedido assistente social do cargo de Subsecretária de Proteção Social Especial na Secretaria de Assistência Social.
+    *   **Secretaria de Assistência Social - Portaria nº 39/2026:** Designa membros da Comissão de Seleção para parcerias (Terceiro Setor).
+    *   **CMDCA - Portaria nº 11/2026:** Prorroga prazo de Procedimento Administrativo Disciplinar.
+    *   **Secretaria de Saúde - Portaria nº 80/2026:** Institui o Núcleo de Apoio à Proteção Infantojuvenil (NAPI).
+    *   **Secretaria de Saúde - Portaria SMS nº 82/2026:** Designa estabelecimentos de saúde para o programa "Agora Tem Especialistas" e habilitação no SCNES.
 
-#### ⚖️ Licitações e Contratos
-* **Pregão Eletrônico nº 0093/2026 / Proc. 102934/2026 (Sec. Municipal de Governo):** Adjudicado e homologado em favor da empresa *ARC Comércio Construção e Administração de Serviços Ltda.* o objeto de fornecimento, implantação, configuração e suporte de hardwares/softwares de monitoramento urbano, no valor total de **R$ 171.799.519,83**.
-* **Pregão Eletrônico nº 0046/2026 (Sec. Municipal de Educação):** Adjudicação e homologação de lotes para aquisição de mobiliário escolar com empresas diversas (destaque para *ABC Indústria e Comércio de Móveis* com R$ 1,89 milhão e *Donana Comercial* com R$ 881 mil).
-* **Dispensa de Licitação nº 182/2026 (Município de Ribeirão Preto):** Contratação da *Softplan Planejamento e Sistemas Ltda.* para hospedagem do sistema "SOLAR BPM" por **R$ 664.942,44** (12 meses).
-* **Pregão Eletrônico nº 0239/2026 (Sec. Administração):** Aviso de licitação para registro de preços visando aquisição de equipamentos de pressão positiva (BiPAP e CPAP) para cumprimento de ações judiciais (Preço máximo: R$ 408.410,04).
-* **Pregão Eletrônico nº 004/2026 (Fundação Dom Pedro II):** Edital lançado para contratação de empresa especializada em fornecimento e instalação de cortinas cênicas para o Theatro Pedro II.
+*   **LICITAÇÃO:**
+    *   *Nota:* O documento traz o sumário indicando a seção de "Licitações e Contratos" nas páginas finais (Administração, Governo, COHAB, FIPASE, IPM e Santa Lydia), porém o texto fornecido pelo extrato digital **interrompe-se na página 21**, cortando o trecho exato dos editais detalhados de licitação.
+    *   **Secretaria Municipal de Esportes:** Registra dispensa/inexigibilidade de chamamento público (Lei 13.019/14) com o Comercial Futebol Clube para a Copinha 2027 (R$ 402.388,80).
 
-#### 👤 Nomeações / Exonerações / Concursos
-* **Câmara Municipal de Ribeirão Preto (Ato da Mesa nº 456):** Exoneração a pedido de Eduardo Verdú do cargo em comissão de Assessor Parlamentar.
-* **Fundação Hospital Santa Lydia:** Divulgação de julgamento de recursos, retificação de notas e **Edital de Homologação** do Processo Seletivo nº 010/2026 para diversos cargos (auxiliares, técnicos, analistas, biólogos, fonoaudiólogos, médicos e psicólogos).
-* **Secretaria Municipal de Administração / Saúde:** Divulgação de resposta a recurso em concurso público de bolsistas do Programa de Aprimoramento Multiprofissional em Hipertensão e Diabetes.
+*   **NOMEAÇÃO:**
+    *   **Secretaria Municipal de Administração / Assistência Social:** Divulgação de tomadas de exercício de servidores nomeados para cargos efetivos (Educadores Sociais e Motorista) e publicação de listagens para promoção de classe por vacância (ex: Cirurgião Dentista).
 
 ---
 
-### 4. Integridade do Texto
-* **Status do documento:** O texto fornecido aparenta estar **completo** (composto por sumário e 39 páginas de conteúdo textual integral, incluindo extratos, termos de compromisso anexos e editais na íntegra), não se limitando a um mero cabeçalho.
+### 4. Alerta sobre a Integridade do Texto
+**Atenção:** O texto fornecido parece **incompleto ao final**, pois a última linha capturada corta abruptamente a *Resolução SMS nº 19/2026* ("...REDES PÚBLICA DO MUNICÍPIO DE RIBEI") e o sumário da edição indicava seções de "Licitações e Contratos" e "Concursos Públicos" nas páginas finais (26 a 33) que não vieram acompanhadas de seus respectivos miolos detalhados de editais licitatórios.

@@ -1,51 +1,55 @@
 # Download | Leitura Digital
 
-Com base nas diretrizes fornecidas para o monitoramento do Diário Oficial de Ribeirão Preto (Edição de 23 de dezembro de 2026), segue a entrega estruturada:
+Com base no texto do Diário Oficial de Ribeirão Preto (Edição nº 12.549, de 24 de dezembro de 2026), apresento o relatório de monitoramento estruturado conforme solicitado:
 
-### 1. Foco Especial: Secretaria Municipal da Fazenda e Assuntos Correlatos
-*   **Decreto nº 292 (17/12/2026):** Autoriza a abertura de crédito extraordinário no valor de **R$ 544.437,08** pela **Secretaria Municipal da Fazenda** a favor da Secretaria Municipal de Infraestrutura e Zeladoria. O recurso é oriundo de excesso de arrecadação do Governo Federal (Portaria nº 4.213/2026) destinado a ações emergenciais decorrentes de vendaval no município.
-*   *Nota:* Embora não tragam o nome explícito da Fazenda, diversas tabelas de vencimentos, tabelas salariais de cargos efetivos, comissionados e agentes políticos vigentes para 2026 foram publicadas pela **Secretaria Municipal de Administração**, impactando diretamente a execução orçamentária e financeira do município.
+---
+
+### 1. Destaques da Secretaria Municipal da Fazenda (e áreas correlatas)
+* **Nomeação / Posse:** Houve o registro de entrada em exercício (em 11/12/2026) do servidor **Diego Candido da Silva** no cargo efetivo de **Auditor Fiscal da Receita Municipal** (1º colocado da lista PCD, concurso público nº 01/2024), formalizado pela Secretária Municipal da Fazenda, Raquel Scheffer Lopes, através da Portaria nº 1443/26 e empossado pela Portaria nº 1731/26.
+* **Orçamento e Finanças (Impacto Indireto):** O Decreto nº 300 homologou crédito adicional de até R$ 330.000,00 para a FIPASE (destinado ao projeto *Health to Business Center* no SUPERA Parque), evidenciando movimentações orçamentárias e suplementações geridas via convênio com a FINEP.
 
 ---
 
 ### 2. Resumo Executivo Objetivo das Principais Publicações
-*   **Gabinete do Prefeito:** 
-    *   Publicação de portarias de férias e substituição de cargos (ex: SASSOM) e exoneração a pedido na Secretaria de Assistência Social.
-    *   **Decretos de Inconstitucionalidade:** O Executivo determinou o não cumprimento de duas leis aprovadas pela Câmara Municipal: a Lei nº 15.370/2026 (capacitação de professores e funcionários da rede de ensino) e a Lei nº 15.377/2026 (política de prevenção e tratamento ao herpes zóster e neuralgia pós-herpética).
-    *   **Instituição de Comissão:** O Decreto nº 298/2026 institui a Comissão Municipal Permanente de Heteroidentificação, vinculada à Secretaria Municipal da Cidadania, Pessoa com Deficiência e Inclusão Social.
-*   **Secretaria Municipal de Administração:** Ampla publicação da tabela de vencimentos e remunerações para o exercício de 2026 (incluindo efetivos, comissionados, magistério, GCM e procuradores), além de editais de promoção de classe por vacância.
-*   **Secretaria Municipal de Água e Esgoto (SAERP):** Notificações de autos de infração e processos administrativos por descumprimento da Resolução ARES PCJ nº 358/2020.
-*   **Secretaria Municipal de Assistência Social:** Designação de membros para a Comissão de Seleção do Marco Regulatório do Terceiro Setor e extratos de entrada em exercício de servidores. Prorrogação de PAD do CMDCA.
-*   **Secretaria Municipal de Esportes:** Extrato de justificativa de inexigibilidade de chamamento público com o Comercial Futebol Clube para a execução da "Copa São Paulo de Futebol Júnior - Copinha 2027" no valor de R$ 402.388,80.
-*   **Secretaria Municipal de Meio Ambiente:** Notificações de autos de infração ambiental com aplicação de multas.
-*   **Secretaria Municipal de Saúde:** Instituição do Núcleo de Apoio à Proteção Infantojuvenil (NAPI) por meio da Portaria nº 80/2026; e designação de estabelecimentos de saúde (Santa Casa, Hospitais Santa Lydia, Imaculada Conceição, Electro Bonini e Cantinho do Céu) para a execução do programa "Agora Tem Especialistas" (Portaria SMS nº 82/2026).
+* **Gabinete do Prefeito:** 
+  * Publicou decretos de **não cumprimento** de leis municipais por vício de inconstitucionalidade: o **Decreto nº 297/2026** (que cria a plataforma digital de atendimento à pessoa com deficiência) e o **Decreto nº 296/2026** (programa de atendimento odontológico para mulheres vítimas de violência doméstica).
+  * O **Decreto nº 300/2026** homologou crédito suplementar de R$ 330.000,00 para a FIPASE (SUPERA Parque).
+  * O **Decreto nº 301/2026** regulamentou a prorrogação para 2027 das alterações temporárias de jornada de trabalho dos servidores públicos municipais, estabelecendo critérios rigorosos para novas concessões e ratificações.
+* **Secretaria Municipal da Fazenda:** Registrou a entrada em exercício de novo Auditor Fiscal da Receita Municipal.
+* **Secretaria Municipal de Saúde:** A Portaria nº 81/26 homologou a não incorporação de diversos medicamentos, insumos e curativos à rede municipal (como Diosmina+Hesperidina, Famotidina, curativo Endoform, Polidocanol, entre outros), detalhando embasamentos técnicos.
+* **Secretaria Municipal de Administração (Licitações e Contratos):** Divulgou extrato de contrato para serviços de limpeza/conservação (R$ 1.019.831,76) e termo de rerratificação de dispensa de licitação para serviços de lavanderia no Centro Administrativo.
+* **Fundação Hospital Santa Lydia:** Publicou dois termos aditivos com a empresa Tauana Comércio e Indústria Ltda para manutenção de autoclaves e centrais de vácuo clínico.
+* **Câmara Municipal:** Publicou ato sobre comissão de obras, a **revogação da Concorrência Eletrônica nº 03/2026** (reforma dos plenários e fachadas do Palácio Antonio Machado Santana) devido a vícios e problemas na estimativa de valor, além de termo de aditamento de convênio de consignação em folha com a Caixa Econômica Federal.
 
 ---
 
 ### 3. Ocorrências Relacionadas às Palavras-Chave de Interesse
 
-*   **DECRETO:**
-    *   **Gabinete do Prefeito - Decreto nº 292/2026:** Autoriza crédito extraordinário de R$ 544.437,08 (via Secretaria da Fazenda para Infraestrutura e Zeladoria) devido a estado de emergência por vendaval.
-    *   **Gabinete do Prefeito - Decreto nº 293/2026:** Determina o não cumprimento da Lei nº 15.370/2026 (capacitação na rede de ensino) por inconstitucionalidade.
-    *   **Gabinete do Prefeito - Decreto nº 295/2026:** Determina o não cumprimento da Lei nº 15.377/2026 (política para Herpes Zóster) por inconstitucionalidade.
-    *   **Gabinete do Prefeito - Decreto nº 298/2026:** Institui a Comissão Municipal Permanente de Heteroidentificação no âmbito do Poder Executivo.
+* **DECRETO:**
+  * **Gabinete do Prefeito - Decreto nº 297/2026:** Determina o não cumprimento dos artigos 4º, 5º e 7º da Lei nº 15.361/2026 (Plataforma digital para PCD) por inconstitucionalidade.
+  * **Gabinete do Prefeito - Decreto nº 296/2026:** Determina o não cumprimento da Lei nº 15.378/2026 (Programa de cuidado odontológico para mulheres vítimas de violência) por inconstitucionalidade.
+  * **Gabinete do Prefeito - Decreto nº 300/2026:** Homologa resolução da FIPASE abrindo crédito suplementar de R$ 330.000,00 para implantação do *Health to Business Center* (SUPERA Parque).
+  * **Gabinete do Prefeito - Decreto nº 301/2026:** Dispõe sobre a prorrogação para 2027 das alterações temporárias de jornada de trabalho dos servidores e fixa critérios de controle.
 
-*   **PORTARIA:**
-    *   **Gabinete do Prefeito - Portaria nº 2054/2026:** Concede férias a agente de fiscalização e define substituição no SASSOM.
-    *   **Gabinete do Prefeito - Portaria nº 2059/2026:** Exonera a pedido assistente social do cargo de Subsecretária de Proteção Social Especial na Secretaria de Assistência Social.
-    *   **Secretaria de Assistência Social - Portaria nº 39/2026:** Designa membros da Comissão de Seleção para parcerias (Terceiro Setor).
-    *   **CMDCA - Portaria nº 11/2026:** Prorroga prazo de Procedimento Administrativo Disciplinar.
-    *   **Secretaria de Saúde - Portaria nº 80/2026:** Institui o Núcleo de Apoio à Proteção Infantojuvenil (NAPI).
-    *   **Secretaria de Saúde - Portaria SMS nº 82/2026:** Designa estabelecimentos de saúde para o programa "Agora Tem Especialistas" e habilitação no SCNES.
+* **PORTARIA:**
+  * **Secretaria Municipal da Fazenda - Portarias nº 1443/26 e nº 1731/26:** Referenciadas no Ato nº 004/2026 sobre a nomeação e posse de Auditor Fiscal da Receita Municipal.
+  * **Secretaria Municipal de Saúde - Portaria nº 81/26:** Homologa a não incorporação de insumos, medicamentos e materiais à padronização da rede municipal de saúde.
 
-*   **LICITAÇÃO:**
-    *   *Nota:* O documento traz o sumário indicando a seção de "Licitações e Contratos" nas páginas finais (Administração, Governo, COHAB, FIPASE, IPM e Santa Lydia), porém o texto fornecido pelo extrato digital **interrompe-se na página 21**, cortando o trecho exato dos editais detalhados de licitação.
-    *   **Secretaria Municipal de Esportes:** Registra dispensa/inexigibilidade de chamamento público (Lei 13.019/14) com o Comercial Futebol Clube para a Copinha 2027 (R$ 402.388,80).
+* **NOMEAÇÃO:**
+  * **Secretaria Municipal da Fazenda - Ato nº 004/2026:** Registra o efetivo exercício do Auditor Fiscal da Receita Municipal, Diego Candido da Silva, nomeado via Portaria nº 1443/26 (lista PCD, concurso 01/2024).
 
-*   **NOMEAÇÃO:**
-    *   **Secretaria Municipal de Administração / Assistência Social:** Divulgação de tomadas de exercício de servidores nomeados para cargos efetivos (Educadores Sociais e Motorista) e publicação de listagens para promoção de classe por vacância (ex: Cirurgião Dentista).
+* **LICITAÇÃO / CONTRATOS / ADITIVOS:**
+  * **Secretaria Municipal de Administração:** 
+    * Extrato de Contrato (Pregão Eletrônico nº 146/2025 - Contrato nº 200/2026): Contratação da empresa *RN Comércio e Serviços LTDA-ME* para serviços de limpeza, asseio e conservação predial no valor de R$ 1.019.831,76.
+    * Extrato de Rerratificação (Dispensa de Licitação nº 144/2025 - Contrato nº 115/2025): Prorrogação de contrato de lavanderia com a empresa *R 2 S Segurança Ltda. - EPP* (valor atualizado de R$ 52.888,32).
+  * **Fundação Hospital Santa Lydia:**
+    * Termo Aditivo nº 344/2026 (Contrato nº 085/2022): Prorrogação e aditivo de R$ 10.074,78 com *Tauana Comércio e Indústria Ltda* para manutenção de autoclaves.
+    * Termo Aditivo nº 364/2026 (Contrato nº 099/2022): Prorrogação e aditivo de R$ 16.732,48 com *Tauana Comércio e Indústria Ltda* para manutenção de centrais de vácuo clínico.
+  * **Câmara Municipal de Ribeirão Preto:**
+    * **Edital de Revogação (Concorrência Eletrônica nº 03/2026 / Processo nº 54.437/2026):** Revogação da licitação para reforma dos plenários I e II, cobertura e restauração das fachadas do Palácio Antonio Machado Santana, motivada por vícios no edital, na composição da estimativa de valor e incongruências nas propostas.
+    * Termo de Aditamento Unilateral nº 01/2026: Supressão de cláusula de ressarcimento de despesas de processamento em convênio de consignação com a Caixa Econômica Federal.
 
 ---
 
-### 4. Alerta sobre a Integridade do Texto
-**Atenção:** O texto fornecido parece **incompleto ao final**, pois a última linha capturada corta abruptamente a *Resolução SMS nº 19/2026* ("...REDES PÚBLICA DO MUNICÍPIO DE RIBEI") e o sumário da edição indicava seções de "Licitações e Contratos" e "Concursos Públicos" nas páginas finais (26 a 33) que não vieram acompanhadas de seus respectivos miolos detalhados de editais licitatórios.
+### 4. Status de Integridade do Texto
+* **O texto está completo e íntegro?** Sim. O conteúdo abrange desde o sumário inicial (Página 1) até os editais e extratos finais da Câmara Municipal (Página 8), contendo o miolo completo das publicações essenciais do Poder Executivo, Administração Direta, Fundação Hospital Santa Lydia e Poder Legislativo.
